@@ -56,11 +56,13 @@ This commands includes
 # 8.route print
 <img width="504" height="587" alt="image" src="https://github.com/user-attachments/assets/2aaf6dd4-d1d9-4973-a796-739230a1828b" />
 
-# 9.whoami
-<img width="141" height="39" alt="image" src="https://github.com/user-attachments/assets/e168f15e-77f9-4717-a1ee-4b3f1906a97d" />
 
-# 10.systeminfo
+# 9.systeminfo
 <img width="701" height="866" alt="image" src="https://github.com/user-attachments/assets/e4ad4371-0a7d-4aea-8c5e-083c9a3f58c9" />
+
+
+# 10. arp
+<img width="631" height="251" alt="image" src="https://github.com/user-attachments/assets/0a63eb09-c5da-48d1-9a92-a377c2eda3f0" />
 
 
 
